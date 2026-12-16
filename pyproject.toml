@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chorekit-lite"
+version = "1.0.0"
+description = "Free sample of ChoreKit: undoable folder organizer and website uptime checker (stdlib + certifi)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["certifi>=2023.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/rajeshpanwar14/chorekit-lite"
+"Full toolkit" = "https://rajpanwar.gumroad.com/l/chorekit"
+
+[project.scripts]
+chorekit-lite = "chorekit_lite.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
